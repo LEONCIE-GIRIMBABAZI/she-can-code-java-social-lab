@@ -1,0 +1,5 @@
+lineNumber,reason,lineContent
+4,Amount must be greater than zero,TXN-003,ACC-005,ACC-006,-40.00
+5,Amount is not a valid number,TXN-004,ACC-007,ACC-008,abc
+6,Expected 4 columns,TXN-005,ACC-009
+8,One or more fields are empty,TXN-007,,ACC-012,300.00
